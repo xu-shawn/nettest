@@ -176,6 +176,7 @@ common_run_options: &common_run_options
   one-cycle-final-div: "1e3"
   lr-schedule: wsd
   wsd-decay-pct: 0.45
+  wsd-shape: sqrt
   dense-weight-decay: 0.02
   lambda-cycle-jitter: true
   jitter-lambda-sample: 0.0035
@@ -196,16 +197,16 @@ common_run_options: &common_run_options
 
 trainer: &trainer
   owner: xu-shawn
-  sha: 5bc6f29339bf82eb67d85f920f2cd390a1d575ff
+  sha: f8fa846a193d1e7ee5fa498619f6274ee08e0ee4
 
 reference_code: &reference_code
   owner: official-stockfish
-  sha: a0eb0b756ebfe98d6c1e81af3f48701c7f052851
+  sha: 84eda064146c63fa3b75464ad423d6bffce4d659
   target: profile-build
 
 testing_code: &testing_code
   owner: official-stockfish
-  sha: a0eb0b756ebfe98d6c1e81af3f48701c7f052851
+  sha: 84eda064146c63fa3b75464ad423d6bffce4d659
   target: profile-build
 
 # --- Grouped Structure Anchors for Redundancy Reduction ---
